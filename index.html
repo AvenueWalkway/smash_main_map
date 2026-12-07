@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Most Popular Smash Ultimate Main by State</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 1000px; margin: 20px auto; padding: 0 16px; }
+  h1 { margin-bottom: 4px; }
+  h2 { margin: 28px 0 4px; font-size: 18px; }
+  .sub { color: #555; margin-top: 0; }
+  svg { width: 100%; height: auto; }
+  path.state { stroke: #fff; stroke-width: 0.7; }
+  path.state:hover { stroke: #222; stroke-width: 1.5; }
+  #legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 8px 0; }
+  .key { display: flex; align-items: center; gap: 6px; font-size: 14px; }
+  .swatch { width: 14px; height: 14px; border-radius: 3px; }
+  #tip { position: fixed; pointer-events: none; background: #fff; border: 1px solid #ccc; border-radius: 6px;
+         padding: 8px 10px; font-size: 13px; box-shadow: 0 2px 8px rgba(0,0,0,.15); display: none; }
+  #notes { color: #555; font-size: 13px; }
+  .bar { fill: #4a78b5; }
+  .bar:hover { fill: #2f5a91; }
+  .barlabel { font-size: 13px; fill: #222; }
+  .barcount { font-size: 13px; fill: #222; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>Most popular Smash Ultimate main, by state</h1>
+<p class="sub">Each player counts once, as their most-played character in reported games.</p>
+<svg id="map" viewBox="0 0 975 610"></svg>
+<div id="legend"></div>
+
+<h2>How many states each character leads</h2>
+<svg id="bars"></svg>
+
+<div id="tip"></div>
+<p id="notes"></p>
+
+<script src="d3.min.js"></script>
+<script src="topojson-client.min.js"></script>
+<script>
+const MIN_PLAYERS = 8;
+const ICON = 26;
+const ALIASES = { "R.O.B.": "rob" };   // if your file is r_o_b.png, delete this entry
+const slug = n => ALIASES[n] ?? n.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
+
+Promise.all([
+  d3.json("states-10m.json"),
+  d3.json("states.json")
+]).then(([us, data]) => {
+  const states = topojson.feature(us, us.objects.states).features;
+  const path = d3.geoPath(d3.geoAlbersUsa().scale(1300).translate([487.5, 305]));
+  const info = d => data[d.properties.name];
+  const ok = d => { const s = info(d); return s && s.n >= MIN_PLAYERS; };
+
+  const svg = d3.select("#map");
+  const tip = d3.select("#tip");
+
+  // state shapes
+  svg.append("g").selectAll("path").data(states).join("path")
+    .attr("class", "state")
+    .attr("d", path)
+    .attr("fill", d => ok(d) ? "#dce6f2" : "#ececec")
+    .on("mousemove", (event, d) => {
+      const s = info(d);
+      let html = `<b>${d.properties.name}</b><br>`;
+      if (!s) html += "No data";
+      else {
+        html += `${s.n} players with reported characters<br>`;
+        if (s.n < MIN_PLAYERS) html += "<i>Too few players to rank</i><br>";
+        for (const [c, k] of Object.entries(s.counts))
+          html += `${c}: ${k} (${Math.round(100 * k / s.n)}%)<br>`;
+      }
+      tip.style("display", "block").style("left", event.clientX + 14 + "px")
+         .style("top", event.clientY + 14 + "px").html(html);
+    })
+    .on("mouseleave", () => tip.style("display", "none"));
+
+  // icons at each state's center
+  svg.append("g").selectAll("image").data(states.filter(ok)).join("image")
+    .attr("href", d => `icons/${slug(info(d).top)}.png`)
+    .attr("width", ICON).attr("height", ICON)
+    .attr("x", d => path.centroid(d)[0] - ICON / 2)
+    .attr("y", d => path.centroid(d)[1] - ICON / 2)
+    .style("pointer-events", "none")
+    .on("error", function () { d3.select(this).remove(); });
+
+  // legend
+  const shown = [...new Set(states.filter(ok).map(d => info(d).top))].sort();
+  const legend = d3.select("#legend");
+  shown.forEach(c => {
+    const k = legend.append("div").attr("class", "key");
+    k.append("img").attr("src", `icons/${slug(c)}.png`).attr("width", 22).attr("height", 22)
+      .on("error", function () { d3.select(this).remove(); });
+    k.append("span").text(c);
+  });
+  legend.append("div").attr("class", "key")
+    .html(`<div class="swatch" style="background:#ececec"></div><span>Fewer than ${MIN_PLAYERS} players / no data</span>`);
+
+  // ---- bar chart: number of states each character leads ----
+  const wins = d3.rollups(states.filter(ok), v => v, d => info(d).top)
+    .sort((a, b) => b[1].length - a[1].length || d3.ascending(a[0], b[0]));
+
+  const rowH = 32, m = { top: 8, right: 40, bottom: 30, left: 190 };
+  const BW = 975, BH = m.top + m.bottom + rowH * wins.length;
+  const bars = d3.select("#bars").attr("viewBox", `0 0 ${BW} ${BH}`);
+
+  const maxWins = d3.max(wins, d => d[1].length);
+  const bx = d3.scaleLinear().domain([0, maxWins]).nice().range([m.left, BW - m.right]);
+  const by = d3.scaleBand().domain(wins.map(d => d[0])).range([m.top, BH - m.bottom]).padding(0.25);
+
+  bars.append("g")
+    .attr("transform", `translate(0,${BH - m.bottom})`)
+    .call(d3.axisBottom(bx).tickValues(bx.ticks(Math.min(maxWins, 10)).filter(Number.isInteger)).tickFormat(d3.format("d")));
+
+  const rows = bars.selectAll("g.row").data(wins).join("g").attr("class", "row");
+
+  rows.append("image")
+    .attr("href", d => `icons/${slug(d[0])}.png`)
+    .attr("x", 6).attr("y", d => by(d[0]) + (by.bandwidth() - 24) / 2)
+    .attr("width", 24).attr("height", 24)
+    .on("error", function () { d3.select(this).remove(); });
+
+  rows.append("text").attr("class", "barlabel")
+    .attr("x", 38).attr("y", d => by(d[0]) + by.bandwidth() / 2).attr("dy", "0.35em")
+    .text(d => d[0]);
+
+  rows.append("rect").attr("class", "bar")
+    .attr("x", bx(0)).attr("y", d => by(d[0]))
+    .attr("width", d => bx(d[1].length) - bx(0)).attr("height", by.bandwidth())
+    .on("mousemove", (event, d) => {
+      tip.style("display", "block").style("left", event.clientX + 14 + "px")
+         .style("top", event.clientY + 14 + "px")
+         .html(`<b>${d[0]}</b><br>${d[1].map(s => s.properties.name).sort().join(", ")}`);
+    })
+    .on("mouseleave", () => tip.style("display", "none"));
+
+  rows.append("text").attr("class", "barcount")
+    .attr("x", d => bx(d[1].length) + 6).attr("y", d => by(d[0]) + by.bandwidth() / 2).attr("dy", "0.35em")
+    .text(d => d[1].length);
+
+  d3.select("#notes").text(
+    "Icon shows the most common main among each state's players (one vote per player). " +
+    "Source: start.gg API, recent Ultimate tournaments; only games with reported characters are counted.");
+});
+</script>
+</body>
+</html>
