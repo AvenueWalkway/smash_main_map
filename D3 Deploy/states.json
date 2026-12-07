@@ -1,0 +1,614 @@
+{
+ "Alaska": {
+  "top": "Incineroar",
+  "share": 0.06060606060606061,
+  "n": 66,
+  "counts": {
+   "Incineroar": 4,
+   "Min Min": 3,
+   "Yoshi": 3,
+   "King K. Rool": 3,
+   "R.O.B.": 2
+  }
+ },
+ "Idaho": {
+  "top": "Cloud",
+  "share": 0.04330708661417323,
+  "n": 254,
+  "counts": {
+   "Cloud": 11,
+   "Pikachu": 9,
+   "Kazuya": 9,
+   "Little Mac": 7,
+   "Mario": 7
+  }
+ },
+ "Alabama": {
+  "top": "Kazuya",
+  "share": 0.03,
+  "n": 200,
+  "counts": {
+   "Kazuya": 6,
+   "Donkey Kong": 6,
+   "Byleth": 6,
+   "Bowser": 6,
+   "King K. Rool": 6
+  }
+ },
+ "Arkansas": {
+  "top": "Incineroar",
+  "share": 0.0379746835443038,
+  "n": 158,
+  "counts": {
+   "Incineroar": 6,
+   "Bowser": 6,
+   "Samus": 5,
+   "Steve": 5,
+   "Kazuya": 5
+  }
+ },
+ "Connecticut": {
+  "top": "Samus",
+  "share": 0.057692307692307696,
+  "n": 156,
+  "counts": {
+   "Samus": 9,
+   "Ness": 8,
+   "Kazuya": 7,
+   "Terry": 7,
+   "R.O.B.": 4
+  }
+ },
+ "Rhode Island": {
+  "top": "Kirby",
+  "share": 0.056338028169014086,
+  "n": 142,
+  "counts": {
+   "Kirby": 8,
+   "Joker": 4,
+   "King K. Rool": 4,
+   "Bowser": 4,
+   "Captain Falcon": 4
+  }
+ },
+ "Louisiana": {
+  "top": "King K. Rool",
+  "share": 0.04225352112676056,
+  "n": 213,
+  "counts": {
+   "King K. Rool": 9,
+   "Roy": 8,
+   "Incineroar": 7,
+   "Zero Suit Samus": 7,
+   "Kazuya": 7
+  }
+ },
+ "Maryland": {
+  "top": "Terry",
+  "share": 0.03557312252964427,
+  "n": 253,
+  "counts": {
+   "Terry": 9,
+   "Cloud": 8,
+   "Donkey Kong": 7,
+   "Mr. Game & Watch": 7,
+   "Little Mac": 7
+  }
+ },
+ "Arizona": {
+  "top": "Cloud",
+  "share": 0.03398058252427184,
+  "n": 206,
+  "counts": {
+   "Cloud": 7,
+   "Roy": 7,
+   "Little Mac": 6,
+   "Snake": 6,
+   "Sora": 5
+  }
+ },
+ "District of Columbia": {
+  "top": "Sonic",
+  "share": 0.04332129963898917,
+  "n": 277,
+  "counts": {
+   "Sonic": 12,
+   "Kazuya": 12,
+   "Terry": 9,
+   "Hero": 9,
+   "Steve": 8
+  }
+ },
+ "North Carolina": {
+  "top": "Joker",
+  "share": 0.03821656050955414,
+  "n": 314,
+  "counts": {
+   "Joker": 12,
+   "King K. Rool": 9,
+   "Little Mac": 9,
+   "Kirby": 8,
+   "Roy": 8
+  }
+ },
+ "Utah": {
+  "top": "R.O.B.",
+  "share": 0.04242424242424243,
+  "n": 165,
+  "counts": {
+   "R.O.B.": 7,
+   "Roy": 6,
+   "Steve": 6,
+   "Ness": 6,
+   "Mii Brawler": 5
+  }
+ },
+ "Colorado": {
+  "top": "Captain Falcon",
+  "share": 0.041884816753926704,
+  "n": 191,
+  "counts": {
+   "Captain Falcon": 8,
+   "Cloud": 8,
+   "Greninja": 7,
+   "Mr. Game & Watch": 6,
+   "Joker": 6
+  }
+ },
+ "California": {
+  "top": "Wii Fit Trainer",
+  "share": 0.04878048780487805,
+  "n": 82,
+  "counts": {
+   "Wii Fit Trainer": 4,
+   "Mewtwo": 4,
+   "Incineroar": 3,
+   "Zero Suit Samus": 3,
+   "Kirby": 3
+  }
+ },
+ "Michigan": {
+  "top": "Joker",
+  "share": 0.034482758620689655,
+  "n": 261,
+  "counts": {
+   "Joker": 9,
+   "Captain Falcon": 8,
+   "Pac-Man": 8,
+   "Pyra & Mythra": 7,
+   "Zelda": 7
+  }
+ },
+ "Illinois": {
+  "top": "Luigi",
+  "share": 0.03879310344827586,
+  "n": 232,
+  "counts": {
+   "Luigi": 9,
+   "Snake": 8,
+   "Joker": 8,
+   "Sephiroth": 7,
+   "Link": 7
+  }
+ },
+ "New Jersey": {
+  "top": "Kazuya",
+  "share": 0.03349282296650718,
+  "n": 209,
+  "counts": {
+   "Kazuya": 7,
+   "Jigglypuff": 6,
+   "Steve": 6,
+   "Sonic": 6,
+   "Mr. Game & Watch": 6
+  }
+ },
+ "Massachusetts": {
+  "top": "Pyra & Mythra",
+  "share": 0.04291845493562232,
+  "n": 233,
+  "counts": {
+   "Pyra & Mythra": 10,
+   "Joker": 10,
+   "Steve": 8,
+   "Hero": 7,
+   "King K. Rool": 6
+  }
+ },
+ "New York": {
+  "top": "Mario",
+  "share": 0.04326923076923077,
+  "n": 208,
+  "counts": {
+   "Mario": 9,
+   "Mii Brawler": 8,
+   "Joker": 8,
+   "Terry": 6,
+   "Pac-Man": 6
+  }
+ },
+ "Virginia": {
+  "top": "R.O.B.",
+  "share": 0.03875968992248062,
+  "n": 258,
+  "counts": {
+   "R.O.B.": 10,
+   "Cloud": 9,
+   "Terry": 9,
+   "Roy": 8,
+   "Kazuya": 7
+  }
+ },
+ "Missouri": {
+  "top": "Cloud",
+  "share": 0.04482758620689655,
+  "n": 290,
+  "counts": {
+   "Cloud": 13,
+   "Pyra & Mythra": 12,
+   "Bowser": 11,
+   "King K. Rool": 9,
+   "Yoshi": 9
+  }
+ },
+ "West Virginia": {
+  "top": "R.O.B.",
+  "share": 0.040697674418604654,
+  "n": 172,
+  "counts": {
+   "R.O.B.": 7,
+   "Pyra & Mythra": 7,
+   "Joker": 7,
+   "Little Mac": 7,
+   "King K. Rool": 7
+  }
+ },
+ "Indiana": {
+  "top": "R.O.B.",
+  "share": 0.03272727272727273,
+  "n": 275,
+  "counts": {
+   "R.O.B.": 9,
+   "Incineroar": 9,
+   "Kirby": 9,
+   "Mr. Game & Watch": 8,
+   "Joker": 8
+  }
+ },
+ "Kentucky": {
+  "top": "Random Character",
+  "share": 0.035897435897435895,
+  "n": 195,
+  "counts": {
+   "Random Character": 7,
+   "King K. Rool": 7,
+   "Incineroar": 7,
+   "King Dedede": 6,
+   "Joker": 6
+  }
+ },
+ "Delaware": {
+  "top": "Yoshi",
+  "share": 0.04504504504504504,
+  "n": 111,
+  "counts": {
+   "Yoshi": 5,
+   "Captain Falcon": 4,
+   "Meta Knight": 4,
+   "Mega Man": 3,
+   "Pikachu": 3
+  }
+ },
+ "Pennsylvania": {
+  "top": "Cloud",
+  "share": 0.035555555555555556,
+  "n": 225,
+  "counts": {
+   "Cloud": 8,
+   "Yoshi": 8,
+   "Kazuya": 7,
+   "Greninja": 7,
+   "Link": 6
+  }
+ },
+ "Maine": {
+  "top": "Little Mac",
+  "share": 0.059322033898305086,
+  "n": 118,
+  "counts": {
+   "Little Mac": 7,
+   "Captain Falcon": 6,
+   "Donkey Kong": 6,
+   "Palutena": 4,
+   "Cloud": 4
+  }
+ },
+ "Kansas": {
+  "top": "Ganondorf",
+  "share": 0.05154639175257732,
+  "n": 97,
+  "counts": {
+   "Ganondorf": 5,
+   "King Dedede": 5,
+   "King K. Rool": 5,
+   "Captain Falcon": 4,
+   "Mario": 4
+  }
+ },
+ "New Mexico": {
+  "top": "R.O.B.",
+  "share": 0.05844155844155844,
+  "n": 154,
+  "counts": {
+   "R.O.B.": 9,
+   "Little Mac": 8,
+   "Cloud": 8,
+   "Joker": 6,
+   "Terry": 6
+  }
+ },
+ "Nevada": {
+  "top": "King K. Rool",
+  "share": 0.04294478527607362,
+  "n": 163,
+  "counts": {
+   "King K. Rool": 7,
+   "Cloud": 7,
+   "Terry": 5,
+   "Falco": 5,
+   "Min Min": 5
+  }
+ },
+ "Nebraska": {
+  "top": "Toon Link",
+  "share": 0.0410958904109589,
+  "n": 146,
+  "counts": {
+   "Toon Link": 6,
+   "Samus": 5,
+   "King Dedede": 5,
+   "Ganondorf": 5,
+   "Roy": 5
+  }
+ },
+ "Tennessee": {
+  "top": "Joker",
+  "share": 0.047619047619047616,
+  "n": 210,
+  "counts": {
+   "Joker": 10,
+   "Pikachu": 6,
+   "Little Mac": 6,
+   "Yoshi": 6,
+   "Ice Climbers": 6
+  }
+ },
+ "Florida": {
+  "top": "Mii Brawler",
+  "share": 0.052083333333333336,
+  "n": 192,
+  "counts": {
+   "Mii Brawler": 10,
+   "Joker": 8,
+   "Pac-Man": 8,
+   "Yoshi": 7,
+   "Hero": 7
+  }
+ },
+ "South Carolina": {
+  "top": "Cloud",
+  "share": 0.04020100502512563,
+  "n": 199,
+  "counts": {
+   "Cloud": 8,
+   "Robin": 7,
+   "Joker": 7,
+   "Mr. Game & Watch": 6,
+   "Ganondorf": 6
+  }
+ },
+ "Georgia": {
+  "top": "Inkling",
+  "share": 0.037037037037037035,
+  "n": 162,
+  "counts": {
+   "Inkling": 6,
+   "Cloud": 6,
+   "Incineroar": 6,
+   "Mario": 5,
+   "Little Mac": 5
+  }
+ },
+ "Hawaii": {
+  "top": "Luigi",
+  "share": 0.05128205128205128,
+  "n": 78,
+  "counts": {
+   "Luigi": 4,
+   "R.O.B.": 4,
+   "Donkey Kong": 3,
+   "King K. Rool": 3,
+   "Joker": 3
+  }
+ },
+ "Iowa": {
+  "top": "Terry",
+  "share": 0.046153846153846156,
+  "n": 195,
+  "counts": {
+   "Terry": 9,
+   "King K. Rool": 9,
+   "Joker": 7,
+   "King Dedede": 6,
+   "Wolf": 6
+  }
+ },
+ "South Dakota": {
+  "top": "Steve",
+  "share": 0.05732484076433121,
+  "n": 157,
+  "counts": {
+   "Steve": 9,
+   "Captain Falcon": 6,
+   "Lucina": 5,
+   "Wolf": 5,
+   "Kazuya": 5
+  }
+ },
+ "Wisconsin": {
+  "top": "Donkey Kong",
+  "share": 0.03690036900369004,
+  "n": 271,
+  "counts": {
+   "Donkey Kong": 10,
+   "Cloud": 9,
+   "Little Mac": 8,
+   "R.O.B.": 7,
+   "Incineroar": 7
+  }
+ },
+ "Minnesota": {
+  "top": "Kazuya",
+  "share": 0.03557312252964427,
+  "n": 253,
+  "counts": {
+   "Kazuya": 9,
+   "Joker": 9,
+   "Steve": 8,
+   "Little Mac": 8,
+   "Cloud": 8
+  }
+ },
+ "Montana": {
+  "top": "Jigglypuff",
+  "share": 0.09734513274336283,
+  "n": 113,
+  "counts": {
+   "Jigglypuff": 11,
+   "Kirby": 5,
+   "Incineroar": 5,
+   "Joker": 4,
+   "Random Character": 3
+  }
+ },
+ "Ohio": {
+  "top": "Kazuya",
+  "share": 0.03557312252964427,
+  "n": 253,
+  "counts": {
+   "Kazuya": 9,
+   "Wolf": 9,
+   "Min Min": 8,
+   "Captain Falcon": 8,
+   "Roy": 7
+  }
+ },
+ "Oklahoma": {
+  "top": "Cloud",
+  "share": 0.057692307692307696,
+  "n": 156,
+  "counts": {
+   "Cloud": 9,
+   "Kazuya": 8,
+   "Pokemon Trainer": 6,
+   "Diddy Kong": 5,
+   "Luigi": 5
+  }
+ },
+ "Mississippi": {
+  "top": "King K. Rool",
+  "share": 0.05113636363636364,
+  "n": 176,
+  "counts": {
+   "King K. Rool": 9,
+   "Pyra & Mythra": 8,
+   "Kazuya": 8,
+   "Min Min": 7,
+   "Bowser": 7
+  }
+ },
+ "New Hampshire": {
+  "top": "Cloud",
+  "share": 0.0425531914893617,
+  "n": 141,
+  "counts": {
+   "Cloud": 6,
+   "Link": 6,
+   "R.O.B.": 5,
+   "Mario": 5,
+   "Incineroar": 4
+  }
+ },
+ "Vermont": {
+  "top": "King K. Rool",
+  "share": 0.07936507936507936,
+  "n": 63,
+  "counts": {
+   "King K. Rool": 5,
+   "Donkey Kong": 3,
+   "Joker": 3,
+   "Zero Suit Samus": 3,
+   "Little Mac": 2
+  }
+ },
+ "North Dakota": {
+  "top": "Sephiroth",
+  "share": 0.07692307692307693,
+  "n": 52,
+  "counts": {
+   "Sephiroth": 4,
+   "Incineroar": 3,
+   "Luigi": 3,
+   "King K. Rool": 3,
+   "Greninja": 2
+  }
+ },
+ "Washington": {
+  "top": "Joker",
+  "share": 0.03914590747330961,
+  "n": 281,
+  "counts": {
+   "Joker": 11,
+   "Yoshi": 8,
+   "Diddy Kong": 8,
+   "Incineroar": 8,
+   "Lucas": 7
+  }
+ },
+ "Oregon": {
+  "top": "Cloud",
+  "share": 0.04411764705882353,
+  "n": 204,
+  "counts": {
+   "Cloud": 9,
+   "King Dedede": 6,
+   "Joker": 6,
+   "Mega Man": 6,
+   "Hero": 6
+  }
+ },
+ "Texas": {
+  "top": "Falco",
+  "share": 0.05063291139240506,
+  "n": 79,
+  "counts": {
+   "Falco": 4,
+   "Ganondorf": 4,
+   "Hero": 3,
+   "Joker": 3,
+   "Piranha Plant": 2
+  }
+ },
+ "Wyoming": {
+  "top": "Kirby",
+  "share": 0.07575757575757576,
+  "n": 66,
+  "counts": {
+   "Kirby": 5,
+   "Mario": 3,
+   "Terry": 3,
+   "Joker": 3,
+   "Sora": 3
+  }
+ }
+}
